@@ -1,4 +1,4 @@
-# Jane Street Real-Time Market Data Forecasting (Kaggle Competition Project) 
+# Jane Street Real-Time Market Data Forecasting | 2025
 
 
 Research-oriented machine learning workflow for short-horizon financial prediction on the Jane Street Real-Time Market Data Forecasting dataset.
